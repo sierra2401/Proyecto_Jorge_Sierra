@@ -1,0 +1,72 @@
+.formula1-bold {
+    -fx-font-family: "Formula1 Display Bold";
+}
+
+.formula1-bold-menu-label {
+    -fx-font-family: "Formula1 Display Bold";
+    -fx-font-size: 16px;
+}
+
+.formula1-regular {
+    -fx-font-family: "Formula1 Display Regular";
+}
+
+.formula1-regular-standard {
+    -fx-font-family: "Formula1 Display Regular";
+    -fx-font-size: 12px;
+}
+
+.formula1-regular-circuit-description {
+    -fx-font-family: "Formula1 Display Regular";
+    -fx-font-size: 13px;
+}
+
+.formula1-wide {
+    -fx-font-family: "Formula1 Display Wide";
+}
+
+.formula1-wide-title {
+    -fx-font-family: "Formula1 Display Wide";
+    -fx-font-size: 20px;
+}
+
+.list-cell {
+    -fx-border-color: #0080D6;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 10;
+    -fx-font-family: "Formula1 Display Regular";
+    -fx-font-size: 12px;
+    -fx-text-fill: black;
+}
+
+.formula1-wide-title-menu-views {
+    -fx-font-family: "Formula1 Display Wide";
+    -fx-font-size: 20px;
+    -fx-text-fill: #0080D6;
+}
+
+.formula1-wide-title-detail-views {
+    -fx-font-family: "Formula1 Display Wide";
+    -fx-font-size: 25px;
+    -fx-text-fill: #0080D6;
+}
+
+.formula1-bold-subtitle-detail-views {
+    -fx-font-family: "Formula1 Display Bold";
+    -fx-font-size: 17px;
+    -fx-text-fill: #0080D6;
+}
+
+.formula1-regular-image-subtitle {
+    -fx-font-family: "Formula1 Display Regular";
+    -fx-font-size: 14px;
+    -fx-text-fill: #0080D6;
+}
+
+.back-button {
+    -fx-background-color: white;
+    -fx-border-color: #0080D6;
+    -fx-border-width: 1px;
+    -fx-border-radius: 50px;
+    -fx-background-radius: 50px;
+}
